@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Cloud & DevOps Engineer | Azure | Automation
 --------------------------------------------
 
-I am an IT professional with 7+ years of experience in the technology industry, including 2+ years of hands-on experience working with Cloud and DevOps technologies.
+I am an IT professional with 7+ years of experience in the technology industry, including 2.5+ years of hands-on experience working with Cloud and DevOps technologies.
 
 I currently work in an application support and enterprise IT environment, where I have developed strong experience in production troubleshooting, incident management, application monitoring, log analysis, Linux, SQL, automation, and enterprise applications.
 
